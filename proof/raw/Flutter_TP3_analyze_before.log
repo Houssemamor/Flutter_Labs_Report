@@ -1,0 +1,15 @@
+Analyzing Flutter_TP3...                                        
+
+   info • The file name 'DetailsScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/DetailsScreen.dart:1:1 • file_names
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: Detailsscreen.mv • lib/DetailsScreen.dart:4:7 • must_be_immutable
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/DetailsScreen.dart:6:3 • use_key_in_widget_constructors
+   info • Use a 'SizedBox' to add whitespace to a layout. Try using a 'SizedBox' rather than a 'Container' • lib/DetailsScreen.dart:16:13 • sized_box_for_whitespace
+   info • The file name 'Movie.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Movie.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/main.dart:18:9 • use_key_in_widget_constructors
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/main.dart:29:9 • use_key_in_widget_constructors
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: CustomSerie.mv • lib/main.dart:52:9 • must_be_immutable
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/main.dart:54:5 • use_key_in_widget_constructors
+   info • Use a 'SizedBox' to add whitespace to a layout. Try using a 'SizedBox' rather than a 'Container' • lib/main.dart:73:22 • sized_box_for_whitespace
+  error • The constructor being called isn't a const constructor. Try removing 'const' from the constructor invocation • test/widget_test.dart:16:29 • const_with_non_const
+
+11 issues found. (ran in 2.2s)

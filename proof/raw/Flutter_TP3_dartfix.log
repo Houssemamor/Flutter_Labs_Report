@@ -1,0 +1,12 @@
+Computing fixes in Flutter_TP3...
+Applying fixes...
+
+lib/DetailsScreen.dart
+  sized_box_for_whitespace - 1 fix
+  use_key_in_widget_constructors - 1 fix
+
+lib/main.dart
+  sized_box_for_whitespace - 1 fix
+  use_key_in_widget_constructors - 3 fixes
+
+6 fixes made in 2 files.

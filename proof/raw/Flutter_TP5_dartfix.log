@@ -1,0 +1,44 @@
+Computing fixes in Flutter_TP5...
+Applying fixes...
+
+lib/Models/Post.dart
+  unused_import - 1 fix
+
+lib/Posts/PostScreen.dart
+  prefer_const_constructors - 4 fixes
+  prefer_const_constructors_in_immutables - 1 fix
+  unused_import - 2 fixes
+  use_key_in_widget_constructors - 1 fix
+
+lib/SplashScreen.dart
+  prefer_const_constructors - 5 fixes
+  prefer_const_literals_to_create_immutables - 1 fix
+  unnecessary_const - 2 fixes
+  use_key_in_widget_constructors - 1 fix
+
+lib/home_screen.dart
+  prefer_const_constructors - 27 fixes
+  sized_box_for_whitespace - 1 fix
+  sort_child_properties_last - 1 fix
+  unnecessary_const - 3 fixes
+  use_key_in_widget_constructors - 1 fix
+
+lib/login_screen.dart
+  duplicate_import - 1 fix
+  prefer_const_constructors - 31 fixes
+  prefer_const_literals_to_create_immutables - 1 fix
+  unnecessary_const - 6 fixes
+  use_key_in_widget_constructors - 1 fix
+
+lib/main.dart
+  prefer_const_constructors - 4 fixes
+  unused_import - 1 fix
+  use_key_in_widget_constructors - 1 fix
+
+lib/signup_screen.dart
+  prefer_const_constructors - 27 fixes
+  sort_child_properties_last - 1 fix
+  unnecessary_const - 4 fixes
+  use_key_in_widget_constructors - 1 fix
+
+130 fixes made in 7 files.

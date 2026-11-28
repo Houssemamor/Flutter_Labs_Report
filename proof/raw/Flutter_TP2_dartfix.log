@@ -1,0 +1,11 @@
+Computing fixes in Flutter_TP2...
+Applying fixes...
+
+lib/main.dart
+  prefer_const_constructors - 7 fixes
+  prefer_final_fields - 2 fixes
+  sort_child_properties_last - 1 fix
+  unnecessary_const - 2 fixes
+  use_key_in_widget_constructors - 2 fixes
+
+14 fixes made in 1 file.

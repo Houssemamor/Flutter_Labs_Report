@@ -1,0 +1,15 @@
+Analyzing Flutter_TP2...                                        
+
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/main.dart:7:7 • use_key_in_widget_constructors
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/main.dart:17:7 • use_key_in_widget_constructors
+   info • Invalid use of a private type in a public API. Try making the private type public, or making the API that uses the private type also be private • lib/main.dart:19:3 • library_private_types_in_public_api
+   info • The private field _todos could be 'final'. Try making the field 'final' • lib/main.dart:23:17 • prefer_final_fields
+   info • The private field _controller could be 'final'. Try making the field 'final' • lib/main.dart:24:26 • prefer_final_fields
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/main.dart:45:16 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/main.dart:54:27 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/main.dart:56:25 • prefer_const_constructors
+   info • The 'child' argument should be last in widget constructor invocations. Try moving the argument to the end of the argument list • lib/main.dart:75:9 • sort_child_properties_last
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/main.dart:75:16 • prefer_const_constructors
+  error • The name 'MyApp' isn't a class. Try correcting the name to match an existing class • test/widget_test.dart:16:35 • creation_with_non_type
+
+11 issues found. (ran in 1.3s)

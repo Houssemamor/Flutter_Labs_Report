@@ -1,0 +1,14 @@
+Analyzing Flutter_Lab4...                                       
+
+   info • The file name 'LoginScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Screens/LoginScreen.dart:1:1 • file_names
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/LoginScreen.dart:28:23 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/LoginScreen.dart:31:28 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/LoginScreen.dart:37:24 • use_build_context_synchronously
+   info • The file name 'RegisterScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Screens/RegisterScreen.dart:1:1 • file_names
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/RegisterScreen.dart:26:23 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/RegisterScreen.dart:30:24 • use_build_context_synchronously
+   info • The file name 'SplashScrenn.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Screens/SplashScrenn.dart:1:1 • file_names
+   info • The file name 'DatabaseHelper.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/db/DatabaseHelper.dart:1:1 • file_names
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/db/DatabaseHelper.dart:22:8 • avoid_print
+
+10 issues found. (ran in 1.4s)

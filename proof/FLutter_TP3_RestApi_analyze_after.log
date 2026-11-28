@@ -1,0 +1,8 @@
+Analyzing FLutter_TP3_RestApi...                                
+
+   info • The file name 'Series.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Series.dart:1:1 • file_names
+   info • The file name 'SeriesDetailScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/SeriesDetailScreen.dart:1:1 • file_names
+   info • The file name 'SeriesProvider.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/SeriesProvider.dart:1:1 • file_names
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/series_list_screen.dart:19:9 • use_build_context_synchronously
+
+4 issues found. (ran in 1.2s)

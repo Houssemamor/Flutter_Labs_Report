@@ -1,0 +1,48 @@
+Resolving dependencies...
+Downloading packages...
+  cupertino_icons 1.0.9 (2.0.0 available)
+  flutter_lints 3.0.2 (6.0.0 available)
+  lints 3.0.0 (6.1.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.18.3 (1.19.0 available)
+  shared_preferences_foundation 2.5.7 (2.6.2 available)
+  test_api 0.7.12 (0.7.15 available)
+  vector_math 2.4.0 (2.4.4 available)
+Got dependencies!
+8 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing Flutter_TP4...                                        
+
+   info • The file name 'GlobalAppBar.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/AppBar/GlobalAppBar.dart:1:1 • file_names
+   info • The file name 'CartProvider.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Cart/CartProvider.dart:1:1 • file_names
+   info • The file name 'CartScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Cart/CartScreen.dart:1:1 • file_names
+   info • The file name 'Car.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Classes/Car.dart:1:1 • file_names
+   info • The file name 'DatabaseHelper.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Database/DatabaseHelper.dart:1:1 • file_names
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Database/DatabaseHelper.dart:22:8 • avoid_print
+   info • The file name 'Home.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Home.dart:1:1 • file_names
+   info • The file name 'CarProvider.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Products/CarProvider.dart:1:1 • file_names
+   info • The file name 'PaymentScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Products/PaymentScreen.dart:1:1 • file_names
+   info • The file name 'ProductDetails.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Products/ProductDetails.dart:1:1 • file_names
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Products/ProductDetails.dart:125:33 • avoid_print
+   info • 'canLaunch' is deprecated and shouldn't be used. Use canLaunchUrl instead. Try replacing the use of the deprecated member with the replacement • lib/Products/ProductDetails.dart:133:45 • deprecated_member_use
+   info • 'launch' is deprecated and shouldn't be used. Use launchUrl instead. Try replacing the use of the deprecated member with the replacement • lib/Products/ProductDetails.dart:134:43 • deprecated_member_use
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Products/ProductDetails.dart:137:35 • avoid_print
+   info • The file name 'Products.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Products/Products.dart:1:1 • file_names
+   info • Invalid use of a private type in a public API. Try making the private type public, or making the API that uses the private type also be private • lib/Products/Products.dart:13:3 • library_private_types_in_public_api
+   info • The file name 'About.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Screens/About.dart:1:1 • file_names
+   info • The file name 'Profile.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Screens/Profile.dart:1:1 • file_names
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/Profile.dart:18:7 • use_build_context_synchronously
+   info • The file name 'SignInScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/SignInScreen.dart:1:1 • file_names
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignInScreen.dart:29:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignInScreen.dart:33:11 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignInScreen.dart:37:30 • use_build_context_synchronously
+   info • The file name 'SignUpScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/SignUpScreen.dart:1:1 • file_names
+warning • The value of the local variable 'name' isn't used. Try removing the variable or using it • lib/SignUpScreen.dart:22:14 • unused_local_variable
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignUpScreen.dart:29:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignUpScreen.dart:32:35 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignUpScreen.dart:36:30 • use_build_context_synchronously
+   info • The file name 'SplashScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/SplashScreen.dart:1:1 • file_names
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SplashScreen.dart:21:11 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SplashScreen.dart:27:11 • use_build_context_synchronously
+
+31 issues found. (ran in 1.4s)

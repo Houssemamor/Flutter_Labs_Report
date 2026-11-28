@@ -1,0 +1,16 @@
+00:00 +0: loading /home/shad/Desktop/Projects/Flutter/Labs_Report/repos/Flutter_TP5/test/widget_test.dart
+test/widget_test.dart:16:35: Error: Cannot invoke a non-'const' constructor where a const expression is expected.
+Try using a constructor or factory that is 'const'.
+    await tester.pumpWidget(const MyApp());
+                                  ^^^^^
+00:00 +0 -1: loading /home/shad/Desktop/Projects/Flutter/Labs_Report/repos/Flutter_TP5/test/widget_test.dart [E]
+  Failed to load "/home/shad/Desktop/Projects/Flutter/Labs_Report/repos/Flutter_TP5/test/widget_test.dart":
+  Compilation failed for testPath=/home/shad/Desktop/Projects/Flutter/Labs_Report/repos/Flutter_TP5/test/widget_test.dart: test/widget_test.dart:16:35: Error: Cannot invoke a non-'const' constructor where a const expression is expected.
+  Try using a constructor or factory that is 'const'.
+      await tester.pumpWidget(const MyApp());
+                                    ^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  /home/shad/Desktop/Projects/Flutter/Labs_Report/repos/Flutter_TP5/test/widget_test.dart: loading /home/shad/Desktop/Projects/Flutter/Labs_Report/repos/Flutter_TP5/test/widget_test.dart

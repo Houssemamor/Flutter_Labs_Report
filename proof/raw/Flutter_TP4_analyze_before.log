@@ -1,0 +1,163 @@
+Analyzing Flutter_TP4...                                        
+
+   info • The file name 'GlobalAppBar.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/AppBar/GlobalAppBar.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/AppBar/GlobalAppBar.dart:8:7 • use_key_in_widget_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/AppBar/GlobalAppBar.dart:12:14 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/AppBar/GlobalAppBar.dart:18:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/AppBar/GlobalAppBar.dart:35:36 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/AppBar/GlobalAppBar.dart:40:40 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/AppBar/GlobalAppBar.dart:46:36 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/AppBar/GlobalAppBar.dart:64:29 • prefer_const_constructors
+   info • The file name 'CartProvider.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Cart/CartProvider.dart:1:1 • file_names
+   info • The private field _cartItems could be 'final'. Try making the field 'final' • lib/Cart/CartProvider.dart:4:16 • prefer_final_fields
+   info • The file name 'CartScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Cart/CartScreen.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/Cart/CartScreen.dart:6:7 • use_key_in_widget_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Cart/CartScreen.dart:13:16 • prefer_const_constructors
+   info • The file name 'Car.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Classes/Car.dart:1:1 • file_names
+   info • The file name 'DatabaseHelper.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Database/DatabaseHelper.dart:1:1 • file_names
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Database/DatabaseHelper.dart:22:8 • avoid_print
+   info • The file name 'Home.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Home.dart:1:1 • file_names
+warning • Unused import: 'package:provider/provider.dart'. Try removing the import directive • lib/Home.dart:2:8 • unused_import
+warning • Unused import: 'Cart/CartProvider.dart'. Try removing the import directive • lib/Home.dart:5:8 • unused_import
+warning • Unused import: 'Cart/CartScreen.dart'. Try removing the import directive • lib/Home.dart:6:8 • unused_import
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/Home.dart:11:7 • use_key_in_widget_constructors
+   info • The private field _widgetOptions could be 'final'. Try making the field 'final' • lib/Home.dart:20:23 • prefer_final_fields
+   info • The file name 'CarProvider.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Products/CarProvider.dart:1:1 • file_names
+   info • The imported package 'http' isn't a dependency of the importing package. Try adding a dependency for 'http' in the 'pubspec.yaml' file • lib/Products/CarProvider.dart:3:8 • depend_on_referenced_packages
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Products/CarProvider.dart:85:3 • avoid_print
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Products/CarProvider.dart:87:3 • avoid_print
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Products/CarProvider.dart:91:5 • avoid_print
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Products/CarProvider.dart:96:7 • avoid_print
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Products/CarProvider.dart:100:7 • avoid_print
+   info • The file name 'PaymentScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Products/PaymentScreen.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/Products/PaymentScreen.dart:7:3 • use_key_in_widget_constructors
+   info • Constructors in '@immutable' classes should be declared as 'const'. Try adding 'const' to the constructor declaration • lib/Products/PaymentScreen.dart:7:3 • prefer_const_constructors_in_immutables
+   info • Unnecessary braces in a string interpolation. Try removing the braces • lib/Products/PaymentScreen.dart:18:27 • unnecessary_brace_in_string_interps
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/PaymentScreen.dart:19:18 • prefer_const_constructors
+   info • The file name 'ProductDetails.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Products/ProductDetails.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/Products/ProductDetails.dart:11:3 • use_key_in_widget_constructors
+   info • Constructors in '@immutable' classes should be declared as 'const'. Try adding 'const' to the constructor declaration • lib/Products/ProductDetails.dart:11:3 • prefer_const_constructors_in_immutables
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:35:29 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:44:30 • prefer_const_constructors
+   info • Unnecessary use of string interpolation. Try replacing the string literal with the variable name • lib/Products/ProductDetails.dart:50:23 • unnecessary_string_interpolations
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:51:30 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:61:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:64:22 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:70:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:71:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:73:22 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:78:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:79:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:81:22 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:87:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:94:29 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:114:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:122:28 • prefer_const_constructors
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Products/ProductDetails.dart:125:33 • avoid_print
+   info • 'canLaunch' is deprecated and shouldn't be used. Use canLaunchUrl instead. Try replacing the use of the deprecated member with the replacement • lib/Products/ProductDetails.dart:133:45 • deprecated_member_use
+   info • 'launch' is deprecated and shouldn't be used. Use launchUrl instead. Try replacing the use of the deprecated member with the replacement • lib/Products/ProductDetails.dart:134:43 • deprecated_member_use
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/Products/ProductDetails.dart:137:35 • avoid_print
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:140:24 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/ProductDetails.dart:140:47 • prefer_const_constructors
+   info • The file name 'Products.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Products/Products.dart:1:1 • file_names
+warning • Unused import: '../AppBar/GlobalAppBar.dart'. Try removing the import directive • lib/Products/Products.dart:5:8 • unused_import
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/Products/Products.dart:10:7 • use_key_in_widget_constructors
+   info • Invalid use of a private type in a public API. Try making the private type public, or making the API that uses the private type also be private • lib/Products/Products.dart:12:3 • library_private_types_in_public_api
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:31:18 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:31:32 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:42:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:50:46 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:58:33 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:75:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:78:33 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement • lib/Products/Products.dart:101:51 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:106:45 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:106:72 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement • lib/Products/Products.dart:129:59 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:132:35 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:140:35 • prefer_const_constructors
+   info • Unnecessary use of string interpolation. Try replacing the string literal with the variable name • lib/Products/Products.dart:142:37 • unnecessary_string_interpolations
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:149:35 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:156:53 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:160:43 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Products/Products.dart:161:44 • prefer_const_constructors
+   info • The file name 'About.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Screens/About.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/Screens/About.dart:3:7 • use_key_in_widget_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Screens/About.dart:6:12 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Screens/About.dart:7:14 • prefer_const_constructors
+   info • The file name 'Profile.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Screens/Profile.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/Screens/Profile.dart:8:7 • use_key_in_widget_constructors
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/Profile.dart:16:7 • use_build_context_synchronously
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Screens/Profile.dart:29:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Screens/Profile.dart:31:22 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Screens/Profile.dart:33:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Screens/Profile.dart:38:26 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/Screens/Profile.dart:43:22 • prefer_const_constructors
+   info • The file name 'SignInScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/SignInScreen.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/SignInScreen.dart:8:7 • use_key_in_widget_constructors
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignInScreen.dart:27:30 • use_build_context_synchronously
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:28:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:28:29 • prefer_const_constructors
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignInScreen.dart:31:11 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignInScreen.dart:35:30 • use_build_context_synchronously
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:36:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:36:29 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:46:16 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:56:25 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:62:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:64:24 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:70:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:71:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:73:24 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:78:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:91:37 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:100:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:109:37 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:118:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:122:34 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:128:30 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:130:32 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:133:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:141:30 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignInScreen.dart:143:32 • prefer_const_constructors
+   info • The file name 'SignUpScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/SignUpScreen.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/SignUpScreen.dart:10:7 • use_key_in_widget_constructors
+warning • The value of the local variable 'name' isn't used. Try removing the variable or using it • lib/SignUpScreen.dart:20:14 • unused_local_variable
+   info • The local variable '_databaseHelper' starts with an underscore. Try renaming the variable to not start with an underscore • lib/SignUpScreen.dart:23:28 • no_leading_underscores_for_local_identifiers
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignUpScreen.dart:27:30 • use_build_context_synchronously
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:28:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:28:29 • prefer_const_constructors
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignUpScreen.dart:30:35 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SignUpScreen.dart:34:30 • use_build_context_synchronously
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:46:16 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:57:25 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:63:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:65:24 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:71:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:72:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:74:24 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:79:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:91:37 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:100:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:109:37 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:118:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:127:37 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:136:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:145:37 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:154:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:158:34 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:164:30 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:166:32 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:169:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:174:30 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SignUpScreen.dart:176:32 • prefer_const_constructors
+   info • The file name 'SplashScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/SplashScreen.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/SplashScreen.dart:8:7 • use_key_in_widget_constructors
+   info • Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation • lib/SplashScreen.dart:12:20 • prefer_const_constructors
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SplashScreen.dart:19:11 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/SplashScreen.dart:25:11 • use_build_context_synchronously
+warning • Unused import: 'package:e_commerce/Products/Products.dart'. Try removing the import directive • lib/main.dart:3:8 • unused_import
+warning • Unused import: 'SplashScreen.dart'. Try removing the import directive • lib/main.dart:9:8 • unused_import
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/main.dart:24:7 • use_key_in_widget_constructors
+
+159 issues found. (ran in 2.8s)

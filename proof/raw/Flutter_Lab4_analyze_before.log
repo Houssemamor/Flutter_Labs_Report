@@ -1,0 +1,19 @@
+Analyzing Flutter_Lab4...                                       
+
+   info • The file name 'LoginScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Screens/LoginScreen.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/Screens/LoginScreen.dart:5:7 • use_key_in_widget_constructors
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/LoginScreen.dart:26:23 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/LoginScreen.dart:29:28 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/LoginScreen.dart:35:24 • use_build_context_synchronously
+   info • The file name 'RegisterScreen.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Screens/RegisterScreen.dart:1:1 • file_names
+   info • The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart'. Try removing the import directive • lib/Screens/RegisterScreen.dart:2:8 • unnecessary_import
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/Screens/RegisterScreen.dart:5:7 • use_key_in_widget_constructors
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/RegisterScreen.dart:25:23 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/RegisterScreen.dart:29:24 • use_build_context_synchronously
+   info • The file name 'SplashScrenn.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/Screens/SplashScrenn.dart:1:1 • file_names
+   info • Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor • lib/Screens/SplashScrenn.dart:5:7 • use_key_in_widget_constructors
+   info • Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check • lib/Screens/SplashScrenn.dart:10:31 • use_build_context_synchronously
+   info • The file name 'DatabaseHelper.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style • lib/db/DatabaseHelper.dart:1:1 • file_names
+   info • Don't invoke 'print' in production code. Try using a logging framework • lib/db/DatabaseHelper.dart:22:8 • avoid_print
+
+15 issues found. (ran in 2.7s)

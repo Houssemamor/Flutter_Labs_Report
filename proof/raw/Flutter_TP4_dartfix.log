@@ -1,0 +1,76 @@
+Computing fixes in Flutter_TP4...
+Applying fixes...
+
+lib/AppBar/GlobalAppBar.dart
+  prefer_const_constructors - 7 fixes
+  use_key_in_widget_constructors - 1 fix
+
+lib/Cart/CartProvider.dart
+  prefer_final_fields - 1 fix
+
+lib/Cart/CartScreen.dart
+  prefer_const_constructors - 1 fix
+  use_key_in_widget_constructors - 1 fix
+
+lib/Home.dart
+  prefer_const_constructors - 4 fixes
+  prefer_final_fields - 1 fix
+  unused_import - 3 fixes
+  use_key_in_widget_constructors - 1 fix
+
+lib/Products/PaymentScreen.dart
+  prefer_const_constructors - 1 fix
+  prefer_const_constructors_in_immutables - 1 fix
+  unnecessary_brace_in_string_interps - 1 fix
+  use_key_in_widget_constructors - 1 fix
+
+lib/Products/ProductDetails.dart
+  prefer_const_constructors - 17 fixes
+  prefer_const_constructors_in_immutables - 1 fix
+  unnecessary_const - 3 fixes
+  unnecessary_string_interpolations - 1 fix
+  use_key_in_widget_constructors - 1 fix
+
+lib/Products/Products.dart
+  deprecated_member_use - 2 fixes
+  prefer_const_constructors - 15 fixes
+  unnecessary_const - 2 fixes
+  unnecessary_string_interpolations - 1 fix
+  unused_import - 1 fix
+  use_key_in_widget_constructors - 1 fix
+
+lib/Screens/About.dart
+  prefer_const_constructors - 2 fixes
+  unnecessary_const - 1 fix
+  use_key_in_widget_constructors - 1 fix
+
+lib/Screens/Profile.dart
+  prefer_const_constructors - 5 fixes
+  unnecessary_const - 1 fix
+  use_key_in_widget_constructors - 1 fix
+
+lib/SignInScreen.dart
+  prefer_const_constructors - 23 fixes
+  unnecessary_const - 6 fixes
+  use_key_in_widget_constructors - 1 fix
+
+lib/SignUpScreen.dart
+  no_leading_underscores_for_local_identifiers - 1 fix
+  prefer_const_constructors - 24 fixes
+  unnecessary_const - 5 fixes
+  use_key_in_widget_constructors - 1 fix
+
+lib/SplashScreen.dart
+  prefer_const_constructors - 2 fixes
+  use_key_in_widget_constructors - 1 fix
+
+lib/main.dart
+  prefer_const_constructors - 3 fixes
+  unnecessary_const - 1 fix
+  unused_import - 2 fixes
+  use_key_in_widget_constructors - 1 fix
+
+test/widget_test.dart
+  prefer_const_constructors - 1 fix
+
+152 fixes made in 14 files.

@@ -1,0 +1,8 @@
+Computing fixes in FLutter_TP3_RestApi...
+Applying fixes...
+
+lib/SeriesDetailScreen.dart
+  prefer_const_constructors_in_immutables - 1 fix
+  use_key_in_widget_constructors - 1 fix
+
+2 fixes made in 1 file.

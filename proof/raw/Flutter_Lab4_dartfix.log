@@ -1,0 +1,14 @@
+Computing fixes in Flutter_Lab4...
+Applying fixes...
+
+lib/Screens/LoginScreen.dart
+  use_key_in_widget_constructors - 1 fix
+
+lib/Screens/RegisterScreen.dart
+  unnecessary_import - 1 fix
+  use_key_in_widget_constructors - 1 fix
+
+lib/Screens/SplashScrenn.dart
+  use_key_in_widget_constructors - 1 fix
+
+4 fixes made in 3 files.

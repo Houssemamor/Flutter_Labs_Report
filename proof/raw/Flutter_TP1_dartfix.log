@@ -1,0 +1,8 @@
+Computing fixes in Flutter_TP1...
+Applying fixes...
+
+lib/main.dart
+  deprecated_member_use - 12 fixes
+  unnecessary_brace_in_string_interps - 2 fixes
+
+14 fixes made in 1 file.
